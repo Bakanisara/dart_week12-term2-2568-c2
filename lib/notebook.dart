@@ -15,5 +15,6 @@ class Notebook {
 void callNotebook() {
   Notebook nb = Notebook();
   nb.name = "Asus Rog";
+  nb._price = 2500.00;
   nb.notebookInfo();
 }
